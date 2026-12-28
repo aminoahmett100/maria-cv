@@ -1,0 +1,84 @@
+/* General Settings */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f2f5;
+    color: #333;
+    line-height: 1.7;
+    margin: 0;
+    padding: 30px;
+}
+
+/* Header */
+header {
+    background-color: #17365d;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+    border-radius: 12px;
+}
+
+header h1 {
+    font-size: 30px;
+    margin-bottom: 5px;
+}
+
+header h2 {
+    color: #f1c75b;
+    border: none;
+}
+
+/* CV Sections */
+section {
+    background-color: white;
+    padding: 25px;
+    margin: 20px auto;
+    max-width: 850px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+/* Section Headings */
+section h2 {
+    color: #17365d;
+    border-bottom: 2px solid #d5a84b;
+    padding-bottom: 8px;
+}
+
+/* Lists */
+ul {
+    padding-left: 25px;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    color: #666;
+    padding: 20px;
+}
+
+/* Mobile Responsive */
+@media (max-width: 600px) {
+    body {
+        padding: 12px;
+    }
+
+    header {
+        padding: 25px 10px;
+    }
+
+    header h1 {
+        font-size: 23px;
+    }
+
+    section {
+        padding: 18px;
+    }
+}
